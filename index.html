@@ -12,7 +12,7 @@
 <meta property="og:description" content="Location de voiture à Hammamet, Nabeul et aéroport Enfidha. Réservation rapide par téléphone ou WhatsApp.">
 <meta property="og:url" content="https://saadaouicar.com/">
 <meta property="og:locale" content="fr_TN">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRental", "name": "Saadaoui Car", "url": "https://saadaouicar.com/", "telephone": "+21651788662", "description": "Location de voitures à Hammamet et Nabeul : prise en charge à l'aéroport Enfidha-Hammamet, à l'hôtel ou sur demande. Réservation par téléphone ou WhatsApp.", "address": {"@type": "PostalAddress", "addressLocality": "Hammamet", "addressRegion": "Nabeul", "postalCode": "8050", "addressCountry": "TN"}, "areaServed": [{"@type": "City", "name": "Hammamet"}, {"@type": "City", "name": "Nabeul"}, {"@type": "Place", "name": "Aéroport Enfidha-Hammamet"}, {"@type": "Country", "name": "Tunisie"}], "availableLanguage": ["fr", "en", "ar"], "sameAs": ["https://www.facebook.com/aymenamine.saadaoui", "https://www.instagram.com/aymen_saadoui1"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRental", "name": "Saadaoui Car", "url": "https://saadaouicar.com/", "telephone": "+21651788662", "description": "Location de voitures à Hammamet et Nabeul : prise en charge à l'aéroport Enfidha-Hammamet, à l'hôtel ou sur demande. Réservation par téléphone ou WhatsApp.", "address": {"@type": "PostalAddress", "addressLocality": "Hammamet", "addressRegion": "Nabeul", "postalCode": "8050", "addressCountry": "TN"}, "areaServed": [{"@type": "City", "name": "Hammamet"}, {"@type": "City", "name": "Nabeul"}, {"@type": "Place", "name": "Aéroport Enfidha-Hammamet"}, {"@type": "Country", "name": "Tunisie"}], "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}, "availableLanguage": ["fr", "en", "ar"], "sameAs": ["https://www.facebook.com/aymenamine.saadaoui", "https://www.instagram.com/aymen_saadoui1"]}</script>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Poppins:wght@300;400;500;600;700;800&family=Yellowtail&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
@@ -280,6 +280,9 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
 .modal{background:#fff;border-radius:4px;padding:1.8rem;max-width:400px;width:92%;position:relative;}
 .modal h3{font-size:1rem;font-weight:700;color:var(--dark);margin-bottom:1.1rem;}
 .modal .close-btn{position:absolute;top:.9rem;right:.9rem;background:none;border:none;font-size:1.2rem;cursor:pointer;color:#999;}
+#modal .modal{max-height:90vh;overflow-y:auto;-webkit-overflow-scrolling:touch;}
+#modal .modal .close-btn{position:sticky;top:0;right:auto;float:right;width:38px;height:38px;margin:-.9rem -.9rem .3rem .6rem;border-radius:50%;background:#f1f2f4;color:#111;font-size:1.6rem;font-weight:400;line-height:1;display:flex;align-items:center;justify-content:center;padding:0 0 3px;z-index:5;box-shadow:0 1px 4px rgba(0,0,0,.12);}
+#modal .modal .close-btn:active{background:#e2e4e8;}
 .ml{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#999;margin-bottom:.3rem;display:block;}
 .modal input,.modal select{width:100%;border:1.5px solid var(--border);border-radius:3px;padding:.6rem .82rem;font-family:'Poppins',sans-serif;font-size:.83rem;color:var(--dark);outline:none;margin-bottom:.75rem;background:#fff;}
 .modal-price{background:var(--light);border-radius:3px;padding:.75rem 1rem;margin-bottom:.9rem;font-size:.84rem;color:var(--dark);}
@@ -645,11 +648,25 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
 .bk-cta{margin-top:.9rem;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:.8rem;width:100%;border:0;background:#FFD369;color:#111827;font-family:inherit;font-weight:700;font-size:1.08rem;padding:1.25rem 1rem;cursor:pointer;transition:background .2s;}
 .bk-cta:hover{background:#ffc94d;}
 .bk-cta-arrow{font-size:1.2rem;font-weight:500;}
+#booking .booking-inner.bk-card{border:1px solid #eceef2;border-radius:18px;padding:.15rem 1.1rem 1.1rem;}
+#booking .bk-card .bk-dates{border-bottom:0;}
+/* مربع الحجز أصغر شوية */
+#booking .booking-inner.bk-card{max-width:330px;padding:.05rem .95rem .9rem;border-radius:16px;}
+#booking .bk-card .bk-row{gap:.75rem;padding:.7rem 0;}
+#booking .bk-card .bk-pin{width:22px;height:22px;flex:0 0 22px;}
+#booking .bk-card .bk-lab{font-size:.6rem;margin-bottom:.2rem;}
+#booking .bk-card .bk-val{font-size:.92rem;}
+#booking .bk-card .bk-cell{padding:.7rem .8rem .8rem 0;}
+#booking .bk-card .bk-cell+.bk-cell{padding-left:.8rem;}
+#booking .bk-card .bk-cell .bk-val{font-size:.82rem;}
+#booking .bk-card .bk-cta{margin-top:.6rem;border-radius:12px;padding:.85rem .9rem;font-size:.92rem;gap:.6rem;}
+#booking .bk-card .bk-cta-arrow{font-size:1rem;}
 .hero-titlebar{display:flex;align-items:flex-start;justify-content:space-between;gap:.8rem;}
 .hero-burger{flex:0 0 auto;width:46px;height:46px;border:1px solid #e5e7eb;border-radius:12px;background:#fff;color:#111827;font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.08);}
 
 /* ═══ EN-TÊTE : tel sous le titre, langue / devise en menus, burger à côté ═══ */
-.brand-head{position:relative;z-index:50;}
+.brand-head{position:sticky;top:0;z-index:200;box-shadow:0 1px 6px rgba(0,0,0,.05);}
+html{scroll-padding-top:110px;}
 .brand-col{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;min-width:0;}
 .head-right{display:flex;flex-direction:column;align-items:flex-end;gap:.25rem;flex-shrink:0;}
 .head-info,.head-info{flex-direction:row;align-items:center;gap:.35rem;flex-shrink:0;}
@@ -710,6 +727,10 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
   <a class="head-phone" href="tel:+21651788662">
       <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="var(--red)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
       +216 51 788 662
+    </a>
+  <a class="head-phone" href="tel:+21694180081">
+      <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="var(--red)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      +216 94 180 081
     </a>
   </div>
 </header>
@@ -778,8 +799,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
       <div class="v-body">
         <div class="v-name">Jetour T2</div>
         <div class="v-cat">SUV · Tout-terrain</div>
-        <div class="v-price" data-base-price="300">300 € <small>/ jour</small></div>
-        <button class="v-btn" onclick="openModal('Jetour T2',300)">Réserver</button>
+        <div class="v-price" data-base-price="90">90 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+        <button class="v-btn" onclick="openModal('Jetour T2',90)">Réserver</button>
       </div>
     </div>
     <div class="v-card">
@@ -787,8 +808,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
       <div class="v-body">
         <div class="v-name">Mercedes-Benz GLA</div>
         <div class="v-cat">SUV · Premium</div>
-        <div class="v-price" data-base-price="150">150 € <small>/ jour</small></div>
-        <button class="v-btn" onclick="openModal('Mercedes-Benz GLA',150)">Réserver</button>
+        <div class="v-price" data-base-price="93">93 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+        <button class="v-btn" onclick="openModal('Mercedes-Benz GLA',93)">Réserver</button>
       </div>
     </div>
     <div class="v-card">
@@ -796,8 +817,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
       <div class="v-body">
         <div class="v-name">Renault Austral</div>
         <div class="v-cat">SUV · Familiale</div>
-        <div class="v-price" data-base-price="120">120 € <small>/ jour</small></div>
-        <button class="v-btn" onclick="openModal('Renault Austral',120)">Réserver</button>
+        <div class="v-price" data-base-price="90">90 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+        <button class="v-btn" onclick="openModal('Renault Austral',90)">Réserver</button>
       </div>
     </div>
     <div class="v-card">
@@ -805,8 +826,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
       <div class="v-body">
         <div class="v-name">Skoda Kushaq</div>
         <div class="v-cat">SUV · Compact</div>
-        <div class="v-price" data-base-price="80">80 € <small>/ jour</small></div>
-        <button class="v-btn" onclick="openModal('Skoda Kushaq',80)">Réserver</button>
+        <div class="v-price" data-base-price="50">50 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+        <button class="v-btn" onclick="openModal('Skoda Kushaq',50)">Réserver</button>
       </div>
     </div>
   </div>
@@ -818,7 +839,7 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
     style="background:#CC0000;color:#fff;border:none;border-radius:3px;
     padding:.85rem 2.5rem;font-family:'Poppins',sans-serif;font-size:.9rem;
     font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;">
-    EXPLOREZ NOTRE FLOTTE (20)
+    EXPLOREZ NOTRE FLOTTE (19)
   </button>
 </div>
 
@@ -835,8 +856,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">SUV · Tout-terrain</div>
         <div class="car-feats"><span class="feat">⚙️ Automatique</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 8L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="300">300 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Jetour T2',300)">Réserver</button>
+          <div class="price" data-base-price="90">90 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Jetour T2',90)">Réserver</button>
         </div>
       </div>
     </div>
@@ -847,8 +868,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">SUV · Premium</div>
         <div class="car-feats"><span class="feat">⚙️ Automatique</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 7L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="150">150 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Mercedes-Benz GLA',150)">Réserver</button>
+          <div class="price" data-base-price="93">93 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Mercedes-Benz GLA',93)">Réserver</button>
         </div>
       </div>
     </div>
@@ -859,8 +880,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">SUV · Familiale</div>
         <div class="car-feats"><span class="feat">⚙️ Automatique</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 6L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="120">120 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Renault Austral',120)">Réserver</button>
+          <div class="price" data-base-price="90">90 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Renault Austral',90)">Réserver</button>
         </div>
       </div>
     </div>
@@ -871,8 +892,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">SUV · Compact</div>
         <div class="car-feats"><span class="feat">⚙️ Automatique</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 6.5L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="80">80 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Skoda Kushaq',80)">Réserver</button>
+          <div class="price" data-base-price="50">50 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Skoda Kushaq',50)">Réserver</button>
         </div>
       </div>
     </div>
@@ -883,8 +904,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">SUV · Compact</div>
         <div class="car-feats"><span class="feat">⚙️ Automatique</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 5.5L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="70">70 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Skoda Kamiq',70)">Réserver</button>
+          <div class="price" data-base-price="50">50 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Skoda Kamiq',50)">Réserver</button>
         </div>
       </div>
     </div>
@@ -895,8 +916,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Économique · Citadine</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 5L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Skoda Fabia',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Skoda Fabia',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -907,8 +928,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Berline · Confort</div>
         <div class="car-feats"><span class="feat">⚙️ Automatique</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 6L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Volkswagen Virtus',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Volkswagen Virtus',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -919,8 +940,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Berline · Confort</div>
         <div class="car-feats"><span class="feat">⚙️ Automatique</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 6L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Skoda Slavia',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Skoda Slavia',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -931,8 +952,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Économique · Citadine</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 5L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Renault Clio',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Renault Clio',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -943,8 +964,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Économique · Berline</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 6L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('MG 5',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('MG 5',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -955,8 +976,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">SUV · Compact</div>
         <div class="car-feats"><span class="feat">⚙️ Automatique</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 6L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Nissan Magnite',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Nissan Magnite',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -967,32 +988,20 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Crossover · Économique</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 6L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Dacia Stepway',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Dacia Stepway',30)">Réserver</button>
         </div>
       </div>
     </div>
 <div class="car">
-      <div class="car-top"><img src="data:image/webp;base64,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" alt="Dacia Logan" loading="lazy"></div>
+      <div class="car-top"><img src="data:image/webp;base64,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" alt="Dacia Logan" loading="lazy"></div>
       <div class="car-info">
         <div class="car-name">Dacia Logan</div>
         <div class="car-cat">Berline · Économique</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 5.5L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Dacia Logan',42)">Réserver</button>
-        </div>
-      </div>
-    </div>
-<div class="car">
-      <div class="car-top"><img src="data:image/webp;base64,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" alt="Dacia Logan" loading="lazy"></div>
-      <div class="car-info">
-        <div class="car-name">Dacia Logan</div>
-        <div class="car-cat">Berline · Économique</div>
-        <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 5.5L/100</span><span class="feat">👥 5 pl.</span></div>
-        <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Dacia Logan',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Dacia Logan',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -1003,8 +1012,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Économique · Citadine</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 4.5L/100</span><span class="feat">👥 4 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('KIA Picanto',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('KIA Picanto',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -1015,8 +1024,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Économique · Citadine</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 5L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Hyundai Grand i10',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Hyundai Grand i10',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -1027,8 +1036,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Économique · Citadine</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 5L/100</span><span class="feat">👥 5 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="42">42 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Suzuki Swift',42)">Réserver</button>
+          <div class="price" data-base-price="30">30 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Suzuki Swift',30)">Réserver</button>
         </div>
       </div>
     </div>
@@ -1039,8 +1048,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Monospace · Familiale</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 6.5L/100</span><span class="feat">👥 7 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="117">117 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Suzuki Ertiga',117)">Réserver</button>
+          <div class="price" data-base-price="110">110 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Suzuki Ertiga',110)">Réserver</button>
         </div>
       </div>
     </div>
@@ -1051,8 +1060,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Van · Passagers</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 9L/100</span><span class="feat">👥 9 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="160">160 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('VW Transporter',160)">Réserver</button>
+          <div class="price" data-base-price="135">135 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('VW Transporter',135)">Réserver</button>
         </div>
       </div>
     </div>
@@ -1063,8 +1072,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="car-cat">Van · Passagers</div>
         <div class="car-feats"><span class="feat">⚙️ Manuel</span><span class="feat">❄️ Clim</span><span class="feat">⛽ 8L/100</span><span class="feat">👥 9 pl.</span></div>
         <div class="car-bot">
-          <div class="price" data-base-price="160">160 € <small>/ jour</small></div>
-          <button class="res-btn" onclick="openModal('Jumpy Combi',160)">Réserver</button>
+          <div class="price" data-base-price="135">135 € <small>/ jour<span style="display:block;color:#E01010;font-weight:600;margin-top:1px">À partir de 12 jours</span></small></div>
+          <button class="res-btn" onclick="openModal('Jumpy Combi',135)">Réserver</button>
         </div>
       </div>
     </div>
@@ -1264,8 +1273,8 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
         <div class="info-item"><span class="ii">📞</span><div><div class="il">Téléphone</div><div class="iv">+216 51 788 662</div></div></div>
         <div class="info-item"><span class="ii wa-icon"><svg viewBox="0 0 32 32" width="20" height="20" fill="#25D366"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.35.66 4.55 1.8 6.42L4 29l7.77-1.75a11.9 11.9 0 0 0 4.24.78h.01c6.63 0 12.01-5.38 12.01-12.02C28.03 8.38 22.65 3 16.01 3zm0 21.82h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.72.84.84-3.63-.24-.37a9.78 9.78 0 0 1-1.53-5.26c0-5.42 4.4-9.82 9.83-9.82a9.75 9.75 0 0 1 6.95 2.88 9.75 9.75 0 0 1 2.88 6.94c0 5.42-4.4 9.82-9.83 9.82.01 0 0 0 0 0zm5.39-7.36c-.29-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.29-.77.96-.94 1.16-.17.2-.35.22-.64.07-.29-.15-1.24-.46-2.36-1.46-.87-.78-1.46-1.73-1.63-2.03-.17-.29-.02-.45.13-.6.13-.13.29-.35.44-.52.15-.17.2-.3.29-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48s1.06 2.87 1.21 3.07c.15.2 2.09 3.2 5.07 4.48.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.08 1.75-.72 2-1.41.24-.7.24-1.29.17-1.41-.07-.13-.27-.2-.56-.35z"/></svg></span><div><div class="il">WhatsApp</div><a class="iv" href="https://wa.me/21694180081" target="_blank" style="color:#25D366;text-decoration:none;">+216 94 180 081</a></div></div>
         <div class="info-item"><span class="ii"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--red)" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></span><div><div class="il">Email</div><a class="iv" href="mailto:carsaadaoui@gmail.com" style="color:var(--dark);text-decoration:none;">carsaadaoui@gmail.com</a></div></div>
-        <div class="info-item"><span class="ii">📍</span><div><div class="il">Adresse</div><div class="iv">Avenue Habib Bourguiba, Tunis 1000</div></div></div>
-        <div class="info-item"><span class="ii">🕐</span><div><div class="il">Horaires</div><div class="iv">Lun–Sam 8h–20h · Dim 9h–17h</div></div></div>
+        <div class="info-item"><span class="ii">📍</span><div><div class="il">Adresse</div><div class="iv">Hammamet 8050</div></div></div>
+        <div class="info-item"><span class="ii">🕐</span><div><div class="il">Horaires</div><div class="iv">Ouvert 24h/24</div></div></div>
       </div>
     </div>
     <div class="cform">
@@ -1438,7 +1447,7 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
 <!-- MODAL RESERVATION -->
 <div class="modal-overlay" id="modal">
   <div class="modal">
-    <button class="close-btn" onclick="closeModal()">✕</button>
+    <button class="close-btn" onclick="closeModal()" aria-label="Fermer">×</button>
     <h3 id="modal-title">Réserver</h3>
     <div id="modal-form-view">
       <span class="ml">Votre nom</span><input type="text" id="m-name" placeholder="Jean Dupont">
@@ -1676,7 +1685,7 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
       fleet.scrollIntoView({behavior:'smooth'});
     } else {
       fleet.style.display = 'none';
-      btn.textContent = 'EXPLOREZ NOTRE FLOTTE (20)';
+      btn.textContent = 'EXPLOREZ NOTRE FLOTTE (19)';
       btn.style.background = '#CC0000';
       document.getElementById('vedettes').scrollIntoView({behavior:'smooth'});
     }
@@ -2010,6 +2019,9 @@ footer{background:var(--light);border-top:1px solid var(--border);padding:2rem 5
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',loadCars); else loadCars();
 })();
+</script>
+<script>
+document.addEventListener('keydown',function(e){ if(e.key==='Escape' && window.closeModal){ try{closeModal();}catch(x){} } });
 </script>
 </body>
 </html>
